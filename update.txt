@@ -1,0 +1,3 @@
+1.5.0
+- The menu now tells you when there is a mod update
+- Opening the radial menu no longer opens the mod menu by itself
